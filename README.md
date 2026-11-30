@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🦅 Harpy eagles have talons larger than a grizzly bear's claws, allowing them to lift sloths.
+🪼 Some jellyfish species are biologically immortal, able to revert back to a juvenile polyp stage.
 <!--ANIMAL_FACT_END-->
