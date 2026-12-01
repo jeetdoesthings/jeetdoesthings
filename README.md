@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🪼 Some jellyfish species are biologically immortal, able to revert back to a juvenile polyp stage.
+🦏 Sumatran rhinos are the smallest rhino species and are covered in a coat of reddish hair.
 <!--ANIMAL_FACT_END-->
