@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🦏 Sumatran rhinos are the smallest rhino species and are covered in a coat of reddish hair.
+🐆 Clouded leopards have the longest canine teeth relative to body size of any living cat.
 <!--ANIMAL_FACT_END-->
