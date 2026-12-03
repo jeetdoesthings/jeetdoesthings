@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🐆 Clouded leopards have the longest canine teeth relative to body size of any living cat.
+🕷️ Bolas spiders swing a single sticky thread coated in moth pheromones to catch flying moths.
 <!--ANIMAL_FACT_END-->
