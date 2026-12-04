@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🕷️ Bolas spiders swing a single sticky thread coated in moth pheromones to catch flying moths.
+🦅 Golden eagles can dive at speeds exceeding 240 kilometers per hour.
 <!--ANIMAL_FACT_END-->
