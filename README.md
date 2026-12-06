@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🐕 African wild dogs have a success rate of over 80% when hunting, far higher than lions.
+🦩 Flamingos are born grey and turn pink from pigments in the algae and shrimp they eat.
 <!--ANIMAL_FACT_END-->
