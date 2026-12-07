@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🦩 Flamingos are born grey and turn pink from pigments in the algae and shrimp they eat.
+🦢 Swans can fly at altitudes of over 8,000 meters during migration.
 <!--ANIMAL_FACT_END-->
