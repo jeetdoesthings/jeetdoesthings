@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🦢 Swans can fly at altitudes of over 8,000 meters during migration.
+🐙 An octopus has three hearts and blue blood.
 <!--ANIMAL_FACT_END-->
