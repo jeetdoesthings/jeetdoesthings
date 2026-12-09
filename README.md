@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🐙 An octopus has three hearts and blue blood.
+🐒 Capuchin monkeys have been observed using stone tools to crack open nuts.
 <!--ANIMAL_FACT_END-->
