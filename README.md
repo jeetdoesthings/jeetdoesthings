@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🦘 Tree kangaroos can leap up to 18 meters down to the ground from trees without injury.
+🦉 Owls can rotate their necks up to 270 degrees.
 <!--ANIMAL_FACT_END-->
