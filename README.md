@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🦉 Owls can rotate their necks up to 270 degrees.
+🦗 Male crickets chirp by rubbing their wings together, a process called stridulation.
 <!--ANIMAL_FACT_END-->
