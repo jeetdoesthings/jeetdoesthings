@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🦗 Male crickets chirp by rubbing their wings together, a process called stridulation.
+🦜 Macaws can live for 50 to 60 years, sometimes outliving their human owners.
 <!--ANIMAL_FACT_END-->
