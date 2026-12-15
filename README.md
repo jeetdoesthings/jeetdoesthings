@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🐝 Male orchid bees collect aromatic compounds from orchids to create unique perfume concoctions for mating.
+🐾 Raccoons have highly sensitive front paws and often appear to 'wash' food before eating it.
 <!--ANIMAL_FACT_END-->
