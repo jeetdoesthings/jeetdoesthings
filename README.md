@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🐾 Raccoons have highly sensitive front paws and often appear to 'wash' food before eating it.
+🐞 Ladybugs release a foul-smelling yellow fluid from their leg joints when threatened.
 <!--ANIMAL_FACT_END-->
