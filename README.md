@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🐞 Ladybugs release a foul-smelling yellow fluid from their leg joints when threatened.
+🐊 The gharial has one of the narrowest snouts of any crocodilian, specialized for catching fish.
 <!--ANIMAL_FACT_END-->
