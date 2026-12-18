@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🐊 The gharial has one of the narrowest snouts of any crocodilian, specialized for catching fish.
+🦀 Some crab species can regrow a lost claw within a year through molting.
 <!--ANIMAL_FACT_END-->
