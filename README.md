@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🦀 Some crab species can regrow a lost claw within a year through molting.
+🦡 Mongooses have specialized acetylcholine receptors that make them resistant to cobra venom.
 <!--ANIMAL_FACT_END-->
