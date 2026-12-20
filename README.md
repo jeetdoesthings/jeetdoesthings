@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🦡 Mongooses have specialized acetylcholine receptors that make them resistant to cobra venom.
+🐦 Sparrows take dust baths to help remove parasites from their feathers.
 <!--ANIMAL_FACT_END-->
