@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🐦 Sparrows take dust baths to help remove parasites from their feathers.
+🐘 Asian elephants can distinguish human languages and even genders associated with past threats.
 <!--ANIMAL_FACT_END-->
