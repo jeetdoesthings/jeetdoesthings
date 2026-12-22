@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🐘 Asian elephants can distinguish human languages and even genders associated with past threats.
+🦃 A turkey's snood, the fleshy bit above its beak, changes color depending on its mood.
 <!--ANIMAL_FACT_END-->
