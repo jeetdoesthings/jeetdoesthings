@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🦃 A turkey's snood, the fleshy bit above its beak, changes color depending on its mood.
+🐋 Right whales were named because whalers considered them the 'right' whales to hunt due to high oil content.
 <!--ANIMAL_FACT_END-->
