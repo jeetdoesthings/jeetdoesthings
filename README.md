@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🐋 Right whales were named because whalers considered them the 'right' whales to hunt due to high oil content.
+🐧 Emperor penguin fathers incubate their eggs on their feet through the Antarctic winter without eating for months.
 <!--ANIMAL_FACT_END-->
