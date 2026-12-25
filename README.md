@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🐧 Emperor penguin fathers incubate their eggs on their feet through the Antarctic winter without eating for months.
+🐬 Amazon river dolphins can turn their necks 90 degrees because their neck vertebrae aren't fused.
 <!--ANIMAL_FACT_END-->
