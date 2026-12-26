@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🐬 Amazon river dolphins can turn their necks 90 degrees because their neck vertebrae aren't fused.
+🐻 A grizzly bear's bite force is strong enough to crush a bowling ball.
 <!--ANIMAL_FACT_END-->
