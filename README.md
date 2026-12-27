@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🐻 A grizzly bear's bite force is strong enough to crush a bowling ball.
+🐦 Male bowerbirds decorate elaborate bowers with blue objects to attract potential mates.
 <!--ANIMAL_FACT_END-->
