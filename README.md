@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🐦 Male bowerbirds decorate elaborate bowers with blue objects to attract potential mates.
+🪲 Dung beetles use the Milky Way galaxy for navigation while rolling dung balls.
 <!--ANIMAL_FACT_END-->
