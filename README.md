@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🪲 Dung beetles use the Milky Way galaxy for navigation while rolling dung balls.
+⭐ Crown-of-thorns starfish eat coral polyps and can devastate coral reefs during population outbreaks.
 <!--ANIMAL_FACT_END-->
