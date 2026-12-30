@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-⭐ Crown-of-thorns starfish eat coral polyps and can devastate coral reefs during population outbreaks.
+🦃 An ostrich's eye is bigger than its brain.
 <!--ANIMAL_FACT_END-->
