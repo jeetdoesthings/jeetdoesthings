@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🦭 Male elephant seals can hold their breath for up to two hours while diving for food.
+🦆 A duck's quack technically does echo, contrary to the old myth.
 <!--ANIMAL_FACT_END-->
