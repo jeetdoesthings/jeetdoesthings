@@ -1,3 +1,3 @@
 <!--ANIMAL_FACT_START-->
-🦆 A duck's quack technically does echo, contrary to the old myth.
+🐝 Honeybees communicate the location of food through a waggle dance.
 <!--ANIMAL_FACT_END-->
